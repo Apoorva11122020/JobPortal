@@ -100,6 +100,7 @@
     { name: "Marketing", slug: "marketing" },
     { name: "Business Development", slug: "business-development" },
     { name: "English Communication", slug: "english-communication" },
+    { name: "Python", slug: "python" },
   ];
 
   const industries = [
